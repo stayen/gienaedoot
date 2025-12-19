@@ -1,0 +1,24 @@
+From: colleague@company.example.com
+To: employee@company.example.com
+Subject: Re: Q4 Project Update Meeting
+Date: Mon, 6 Jan 2025 09:30:00 +0000
+Message-ID: <work456@company.example.com>
+Content-Type: text/plain; charset="utf-8"
+
+Hi,
+
+Thanks for the update on the project status. I've reviewed the documents
+you attached and have a few comments.
+
+Could we schedule a meeting this week to discuss the timeline? I'm available
+Thursday afternoon or Friday morning.
+
+Also, please remember to submit your timesheet by end of day Friday.
+
+Best regards,
+John
+
+-- 
+John Smith
+Project Manager
+Company Inc.

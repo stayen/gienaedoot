@@ -1,0 +1,21 @@
+From: spammer@evil.example.com
+To: victim@example.com
+Subject: URGENT: You've Won $1,000,000!!!
+Date: Mon, 1 Jan 2025 12:00:00 +0000
+Message-ID: <spam123@evil.example.com>
+Content-Type: text/plain; charset="utf-8"
+X-Priority: 1
+
+CONGRATULATIONS!!!
+
+You have been selected as the WINNER of our GRAND PRIZE LOTTERY!
+
+Click here NOW to claim your $1,000,000 prize:
+http://totally-not-spam.evil.example.com/claim?id=12345
+
+This offer is LIMITED TIME ONLY! Act NOW or lose your chance FOREVER!
+
+FREE MONEY waiting for you! Don't miss this INCREDIBLE opportunity!
+
+Best regards,
+Nigerian Prince
